@@ -1,4 +1,4 @@
-package io.github.bizcub.unilink.platform;
+package io.github.bizcub.unilink.neoforge;
 
 import io.github.bizcub.unilink.Main;
 import io.github.bizcub.unilink.config.ConfigHelper;

@@ -1,4 +1,4 @@
-package io.github.bizcub.unilink.platform;
+package io.github.bizcub.unilink.fabric;
 
 import io.github.bizcub.unilink.Main;
 import com.terraformersmc.modmenu.api.ConfigScreenFactory;
